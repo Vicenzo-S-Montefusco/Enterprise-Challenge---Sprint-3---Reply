@@ -1,0 +1,17 @@
+ML Classification Results - Overheat Risk
+Accuracy: 0.9960
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00       248
+           1       1.00      0.50      0.67         2
+
+    accuracy                           1.00       250
+   macro avg       1.00      0.75      0.83       250
+weighted avg       1.00      1.00      1.00       250
+
+
+Confusion Matrix:
+[[248   0]
+ [  1   1]]
